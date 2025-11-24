@@ -1,12 +1,28 @@
+
+Listen
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <title>JavaScript Increment and Decrement</title>
-</head>
-<body>
-    <div>
-        <div id="result">Replace Me</div>
-    </div>
-    <script src="index.js"></script>
-</body>
+<html>
+  <head>
+    <title>Ice Cream Flavors</title>
+  </head>
+  <body>
+    <h2>Ice Cream Flavors</h2>
+    <div id="result"></div>
+
+    <script>
+      window.iceCreamFlavors = ['chocolate', 'vanilla', 'twist'];
+
+      const resultDiv = document.getElementById('result');
+      const ul = document.createElement('ul');
+
+      iceCreamFlavors.forEach(flavor => {
+        const li = document.createElement('li');
+        li.textContent = flavor;
+        ul.appendChild(li);
+      });
+
+      resultDiv.appendChild(ul);
+    </script>
+  </body>
 </html>
+
