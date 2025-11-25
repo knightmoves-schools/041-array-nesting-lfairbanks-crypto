@@ -1,13 +1,4 @@
-# 041 Array Nesting
-
-[![041 Array Nesting](https://img.youtube.com/vi/x9XjIpx7IBc/0.jpg)](https://www.youtube.com/watch?v=x9XjIpx7IBc)
-
-the index.js file
-- should create an array named groupedNumbers
-- should add an array containing 1, 3, and 5 to groupedNumbers
-- should add an array containing 2, 4, and 6 to groupedNumbers
-- should assign the innerHTML of the HTML element with the id result to the groupedNumbers
-
+c 
 resources:
 - https://www.w3schools.com/js/js_let.asp
 - https://www.w3schools.com/js/js_arrays.asp
