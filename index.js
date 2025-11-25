@@ -1,29 +1,24 @@
 
-Listen
-<!DOCTYPE html>
-<html>
-  <head>
-    <title>Ice Cream Flavors</title>
-  </head>
-  <body>
-    <h2>Ice Cream Flavors</h2>
-    <div id="result"></div>
+/*
+ * index.js
+ * This file creates a nested array named `groupedNumbers` and writes
+ * it to the DOM element with id `result` so the tests and index.html
+ * match expectations.
+ */
 
-    <script>
-      window.iceCreamFlavors = ['chocolate', 'vanilla', 'twist'];
+// Create the groupedNumbers array and expose it globally so tests can
+// access it from the page context.
+window.groupedNumbers = [
+  [1, 3, 5],
+  [2, 4, 6]
+];
 
-      const resultDiv = document.getElementById('result');
-      const ul = document.createElement('ul');
+// Update the DOM with a string representation of the groupedNumbers
+// so the #result element innerHTML equals groupedNumbers.toString().
+const resultElement = document.getElementById('result');
+if (resultElement) {
+  resultElement.innerHTML = window.groupedNumbers.toString();
+}
 
-      iceCreamFlavors.forEach(flavor => {
-        const li = document.createElement('li');
-        li.textContent = flavor;
-        ul.appendChild(li);
-      });
-
-      resultDiv.appendChild(ul);
-    </script>
-  </body>
-</html>
 
 
